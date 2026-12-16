@@ -1,1 +1,10 @@
+# build
 target/
+
+# Backups e arquivos temporários do Emacs
+*~
+\#*\#
+.#*
+*.elc
+auto-save-list/
+.saves-*
