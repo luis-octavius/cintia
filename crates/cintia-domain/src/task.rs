@@ -132,7 +132,10 @@ pub fn total_focus_seconds(
     let mut children_by_parent: HashMap<TaskId, Vec<TaskId>> = HashMap::new();
     for task in tasks {
         if let Some(parent_id) = task.parent_id {
-            children_by_parent.entry(parent_id).or_default().push(task.id);
+            children_by_parent
+                .entry(parent_id)
+                .or_default()
+                .push(task.id);
         }
     }
 

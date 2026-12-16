@@ -44,8 +44,16 @@ mod tests {
         let now = Utc::now();
 
         let parent = Task::new(user_id, "Aprender Rust", None, true, now).unwrap();
-        let child = Task::new(user_id, "Ler capítulo sobre Traits", Some(parent.id), true, now).unwrap();
-        let grandchild = Task::new(user_id, "Fazer exercícios", Some(child.id), false, now).unwrap();
+        let child = Task::new(
+            user_id,
+            "Ler capítulo sobre Traits",
+            Some(parent.id),
+            true,
+            now,
+        )
+        .unwrap();
+        let grandchild =
+            Task::new(user_id, "Fazer exercícios", Some(child.id), false, now).unwrap();
         let unrelated = Task::new(user_id, "Outra tarefa", None, false, now).unwrap();
 
         let mut s1 = PomodoroSession::start(user_id, parent.id, PomodoroPreset::Minutes25, now);

@@ -26,4 +26,7 @@ pub enum DomainError {
 
     #[error("unauthorized access")]
     Unauthorized,
+
+    #[error("error parsing input")]
+    ErrorParsingInput,
 }
