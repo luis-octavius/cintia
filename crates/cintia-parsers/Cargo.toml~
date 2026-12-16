@@ -1,0 +1,8 @@
+[package]
+name = "cintia-parsers"
+cintia-domain = { path = "../cintia-domain" }
+
+[dependencies]
+ammonia = "4.2.6"
+orgize = "0.9.0"
+pulldown-cmark = { version = "0.13.6", default-features = false }

@@ -1,0 +1,12 @@
+[package]
+name = "cintia-parsers"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+cintia-domain = { path = "../cintia-domain" }
+ammonia = "4.2.6"
+orgize = "0.9.0"
+pulldown-cmark = { version = "0.13.6" , features = ["html"] }
