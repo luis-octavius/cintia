@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" width="680" height="260">
+  <rect width="680" height="260" fill="#FFFFFF"/>
+  <g id="sun-rays">
+    <line x1="223.10" y1="192.93" x2="232.05" y2="206.20" stroke="#F7CD1F" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="193.75" y1="204.55" x2="196.31" y2="220.35" stroke="#F7CD1F" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="162.23" y1="202.79" x2="157.93" y2="218.20" stroke="#F7CD1F" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="134.36" y1="187.97" x2="123.99" y2="200.16" stroke="#F7CD1F" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="115.28" y1="162.83" x2="100.75" y2="169.54" stroke="#F7CD1F" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="108.50" y1="132.00" x2="92.50" y2="132.00" stroke="#F7CD1F" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="115.28" y1="101.17" x2="100.75" y2="94.46" stroke="#F7CD1F" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="134.36" y1="76.03" x2="123.99" y2="63.84" stroke="#F7CD1F" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="162.23" y1="61.21" x2="157.93" y2="45.80" stroke="#F7CD1F" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="193.75" y1="59.45" x2="196.31" y2="43.65" stroke="#F7CD1F" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="223.10" y1="71.07" x2="232.05" y2="57.80" stroke="#F7CD1F" stroke-width="7.2" stroke-linecap="round"/>
+  </g>
+  <circle id="sun-body" cx="182.00" cy="132.00" r="62.00" fill="#FFE135"/>
+  <path id="sun-c-border" d="M 221.56 93.79 A 55.00 55.00 0 1 0 221.56 170.21" fill="none" stroke="#D99800" stroke-width="14.00" stroke-linecap="round"/>
+  <g id="wordmark-intia">
+    <line x1="280.00" y1="111.00" x2="280.00" y2="185.00" stroke="#17A572" stroke-width="14.0" stroke-linecap="round"/>
+    <circle cx="280.00" cy="79.00" r="7.98" fill="#17A572"/>
+    <line x1="322.00" y1="111.00" x2="322.00" y2="185.00" stroke="#17A572" stroke-width="14.0" stroke-linecap="round"/>
+    <path d="M 322.00 139.00 C 322.00 108.00, 376.00 108.00, 376.00 139.00 L 376.00 185.00" fill="none" stroke="#17A572" stroke-width="14.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 422.00 81.00 L 422.00 163.00 C 422.00 185.00, 430.00 186.00, 444.00 184.00" fill="none" stroke="#17A572" stroke-width="14.0" stroke-linecap="round"/>
+    <line x1="405.00" y1="113.00" x2="443.00" y2="113.00" stroke="#17A572" stroke-width="14.0" stroke-linecap="round"/>
+    <line x1="478.00" y1="111.00" x2="478.00" y2="185.00" stroke="#17A572" stroke-width="14.0" stroke-linecap="round"/>
+    <circle cx="478.00" cy="79.00" r="7.98" fill="#17A572"/>
+    <ellipse cx="550.00" cy="148.00" rx="34.00" ry="37.00" fill="none" stroke="#17A572" stroke-width="14.0"/>
+    <line x1="584.00" y1="111.00" x2="584.00" y2="185.00" stroke="#17A572" stroke-width="14.0" stroke-linecap="round"/>
+  </g>
+</svg>

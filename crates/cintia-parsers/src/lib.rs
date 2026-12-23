@@ -63,11 +63,13 @@ mod tests {
     // markdown tests
     #[test]
     fn parses_markdown_text_gracefully() {
-
         let input = "# Headline 1 \n1. Item 1\n2. Item 2";
         let output = render_to_html(input, Markdown);
 
-        assert_eq!(output, "<h1>Headline 1</h1>\n<ol>\n<li>Item 1</li>\n<li>Item 2</li>\n</ol>\n");
+        assert_eq!(
+            output,
+            "<h1>Headline 1</h1>\n<ol>\n<li>Item 1</li>\n<li>Item 2</li>\n</ol>\n"
+        );
     }
 
     #[test]
@@ -79,7 +81,10 @@ mod tests {
         let output = render_to_html(input, Markdown);
 
         assert!(!output.contains("<script>alert(1)</script>"));
-        assert_eq!(output, "<pre><code>&lt;h1&gt;Passou&lt;/h1&gt;\n&lt;script&gt;alert(1)&lt;/script&gt;\n</code></pre>\n");
+        assert_eq!(
+            output,
+            "<pre><code>&lt;h1&gt;Passou&lt;/h1&gt;\n&lt;script&gt;alert(1)&lt;/script&gt;\n</code></pre>\n"
+        );
     }
 
     #[test]
@@ -115,7 +120,10 @@ mod tests {
         let input = "<h2>Headline 2</h2><stdio.h>";
         let output = render_to_html(input, PlainText);
 
-        assert_eq!(output, "<pre>&lt;h2&gt;Headline 2&lt;/h2&gt;&lt;stdio.h&gt;</pre>");
+        assert_eq!(
+            output,
+            "<pre>&lt;h2&gt;Headline 2&lt;/h2&gt;&lt;stdio.h&gt;</pre>"
+        );
     }
 
     #[test]
@@ -124,7 +132,5 @@ mod tests {
         let output = render_to_html(input, PlainText);
 
         assert_eq!(output, "<pre>A &amp; B</pre>");
-
     }
-
 }

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <g id="sun-rays">
+    <line x1="221.50" y1="128.00" x2="237.50" y2="128.00" stroke="#FFC629" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="208.97" y1="174.75" x2="222.83" y2="182.75" stroke="#FFC629" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="174.75" y1="208.97" x2="182.75" y2="222.83" stroke="#FFC629" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="128.00" y1="221.50" x2="128.00" y2="237.50" stroke="#FFC629" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="81.25" y1="208.97" x2="73.25" y2="222.83" stroke="#FFC629" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="47.03" y1="174.75" x2="33.17" y2="182.75" stroke="#FFC629" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="34.50" y1="128.00" x2="18.50" y2="128.00" stroke="#FFC629" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="47.03" y1="81.25" x2="33.17" y2="73.25" stroke="#FFC629" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="81.25" y1="47.03" x2="73.25" y2="33.17" stroke="#FFC629" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="128.00" y1="34.50" x2="128.00" y2="18.50" stroke="#FFC629" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="174.75" y1="47.03" x2="182.75" y2="33.17" stroke="#FFC629" stroke-width="7.2" stroke-linecap="round"/>
+    <line x1="208.97" y1="81.25" x2="222.83" y2="73.25" stroke="#FFC629" stroke-width="7.2" stroke-linecap="round"/>
+  </g>
+  <circle id="sun-body" cx="128.00" cy="128.00" r="82.00" fill="#FFD23F"/>
+  <path id="sun-c-border" d="M 179.43 78.33 A 71.50 71.50 0 1 0 179.43 177.67" fill="none" stroke="#E08400" stroke-width="21.00" stroke-linecap="round"/>
+</svg>

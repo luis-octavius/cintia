@@ -171,16 +171,16 @@ erDiagram
 - [x] Definir traits de repositório da Arquitetura Hexagonal (`ports.rs`).
 - [x] Escrever e validar testes unitários de domínio (`cargo test -p cintia-domain`).
 
-### Marco 2 - Parsers e Compatibilidade WebAssembly (Em Andamento)
+### Marco 2 - Parsers e Compatibilidade WebAssembly (Concluído)
 
-- [ ] Instalar o target `wasm32-unknown-unknown` via `rustup` e validar compilação de `cintia-domain` para WASM.
+- [x] Instalar o target `wasm32-unknown-unknown` via `rustup` e validar compilação de `cintia-domain` para WASM.
 - [x] Criar a estrutura da crate `crates/cintia-parsers` e registrá-la no `Cargo.toml` raiz.
-- [ ] Adicionar dependências `cintia-domain`, `pulldown-cmark`, `orgize` e `ammonia` em `cintia-parsers`.
-- [ ] Implementar a função pública `render_to_html(input: &str, format: ContentFormat) -> String` cobrindo Org, Markdown, HTML e PlainText com sanitização.
-- [ ] Escrever testes unitários para os 4 formatos em `cintia-parsers`.
-- [ ] Validar `cargo test -p cintia-parsers` e `cargo check -p cintia-parsers --target wasm32-unknown-unknown`.
+- [x] Adicionar dependências `cintia-domain`, `pulldown-cmark`, `orgize` e `ammonia` em `cintia-parsers`.
+- [x] Implementar a função pública `render_to_html(input: &str, format: ContentFormat) -> String` cobrindo Org, Markdown, HTML e PlainText com sanitização.
+- [x] Escrever testes unitários para os 4 formatos em `cintia-parsers`.
+- [x] Validar `cargo test -p cintia-parsers` e `cargo check -p cintia-parsers --target wasm32-unknown-unknown`.
 
-### Marco 3 - Backend Axum, PostgreSQL e Multi-usuário (Pendente)
+### Marco 3 - Backend Axum, PostgreSQL e Multi-usuário (Em Andamento)
 
 - [ ] Configurar `docker-compose.yml` com serviço PostgreSQL local para desenvolvimento.
 - [ ] Criar a crate `crates/cintia-backend` e registrá-la no Workspace.
