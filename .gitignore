@@ -8,3 +8,5 @@ target/
 *.elc
 auto-save-list/
 .saves-*
+
+.env
